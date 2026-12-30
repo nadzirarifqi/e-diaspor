@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #f7f6f1;
+  --color-surface: #ffffff;
+  --color-sage-wash: #ebf2ed;
+  --color-sage-border: #d5e1d9;
+  --color-forest-950: #082317;
+  --color-forest-900: #0d3322;
+  --color-forest-800: #144931;
+  --color-forest-700: #1c6242;
+  --color-emerald-accent: #247b53;
+  --color-gold-600: #9f6f25;
+  --color-gold-500: #bd8834;
+  --color-gold-100: #f7efe0;
+  --color-cream: #f8f6ee;
+  --color-ink: #112219;
+  --color-ink-secondary: #3f5247;
+  --color-ink-muted: #617469;
+  --color-line: #dde3de;
+
+  --font-sans: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), "Fraunces", Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 88px;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+}
+
+.bg-grain-subtle {
+  background-image: radial-gradient(rgba(13, 51, 34, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
